@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Editor / office temp & lock files
+*.swp
+*.tmp
+.~lock.*#
+
+# Project document (kept local for now)
+Options_Pricing_Explained.pdf
+
+# Generated artifacts (regenerate with the example scripts)
+examples/convergence.html

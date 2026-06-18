@@ -1,0 +1,11 @@
+# Core numerics
+numpy>=1.24
+scipy>=1.11
+
+# Visualization (interactive plots + dashboard)
+plotly>=5.18
+streamlit>=1.30
+matplotlib>=3.7   # static convergence PNG for the README
+
+# Testing / validation
+pytest>=7.0
